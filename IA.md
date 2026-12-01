@@ -1,0 +1,21 @@
+# Activité IA 
+
+## Outil utilisé
+Nom de l'IA : ChatGpt (GPT -6)
+
+## Prompt
+Propose une architecture CI/CD pour une petite API de tickets.
+
+## Résumé de la réponse
+l'architecture proposée repose sur GitHub et GitHub Actions pour gérer automatiquement le code et les étapes CI/CD. A chaque modification du code , des tests sont exécutés pour détecter les erreurs . Si les tests réussissent , Docker construit une image de l'application qui est ensuite déployée sur un serveur Linux. PostfreSQL est utilisé pour stocker les données des tickets. Cette architecture permet de gagner du temps, de limiter les erreurs et de facilité les mises à jour.
+
+## Hypothèses non justifiées
+1. Hypothèse : l'API sera développée avec Python et FastAPI
+Ma proposition: le langage et le framework doivent etre choisis selon les compétences de l'équîpe et les exigences du projet .
+
+2. Hypothèse : Le projet utilisera Github Actions et Docker Hub.
+Ma proposition : On pouurait aussi utiliser GitLab CI/CD ou Jenkins, ainsi qu'un autre registre d'images selon les besoins.
+
+3. Hypothèse : L'application sera hébergée sur un VPS LINUX avec PostgreSQL.
+Ma proposition : Il faut d'abord connaitre le budget, le nombre de users et les besoins en hébergement avant de choisir le serveur et la base de données.
+
